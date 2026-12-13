@@ -1,0 +1,12 @@
+// プロジェクト全体のビルド設定(アプリとテストのすべてのターゲットに効く)。
+// アプリにだけ要る設定(識別子、権限、著作権の表記)は App.xcconfig に置く。
+// テストのターゲットの識別子は、project.pbxproj の各ターゲットに書いてある。
+MARKETING_VERSION = 1.0
+CURRENT_PROJECT_VERSION = 3
+MACOSX_DEPLOYMENT_TARGET = 26.2
+
+// 署名の初期値は、その場かぎりの署名(ソースからビルドする人が、証明書なしでビルドできるようにする)。
+// 自分の証明書で署名するときは、Git 管理外の Signing.xcconfig で上書きする(見本は Signing.xcconfig.example)。
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = -
+#include? "Signing.xcconfig"

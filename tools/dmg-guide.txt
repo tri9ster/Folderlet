@@ -1,0 +1,58 @@
+Folderlet のはじめかた
+======================
+
+(English follows.)
+
+このアプリは、Apple の公証を受けていません(作者が Apple の有料の開発者プログラムに入っていないため)。
+そのため、はじめて開くときと、新しい版に入れ替えたときに、macOS に止められます。次の手順で開いてください。
+
+■ 入れる
+1. Folderlet を「Applications」フォルダへドラッグします。
+
+■ はじめて開く
+1. 「アプリケーション」フォルダの Folderlet をダブルクリックします。
+2. 「"Folderlet.app" は開いていません」と出たら、「完了」を押します(「ゴミ箱に入れる」は押さないでください)。
+3. システム設定を開き、「プライバシーとセキュリティ」を選びます。
+4. 下のほうの「セキュリティ」の欄に、「お使いの Mac を保護するために "Folderlet.app" がブロックされました。」と出ています。
+   その右の「このまま開く」を押し、Mac のパスワードを入れます。
+5. もう一度確かめる画面が出たら、「このまま開く」を押します。
+
+■ 使いはじめる
+- Folderlet は、メニューバーにアイコン(フォルダの絵)を出すアプリです。Dock には出ません。
+- メニューバーのアイコンを押し、「フォルダを追加…」で、よく使うフォルダを選びます。
+  Folderlet は、ここで選んだフォルダの中だけを読み書きします。
+
+■ 新しい版に入れ替えたとき
+- 「はじめて開く」の手順が、もう一度要ります。
+- 登録したフォルダと設定は、そのまま残ります。
+
+くわしくは、GitHub のリポジトリの README を見てください。
+
+
+How to start Folderlet
+======================
+
+This app is not notarized by Apple (the author is not a member of Apple's paid Developer Program).
+macOS blocks it the first time you open it and each time you install a new version. Open it as follows.
+
+■ Install
+1. Drag Folderlet to the Applications folder.
+
+■ Open it for the first time
+1. Double-click Folderlet in the Applications folder.
+2. When you see '"Folderlet.app" Not Opened', click "Done" (do not click "Move to Trash").
+3. Open System Settings and choose "Privacy & Security".
+4. Near the bottom, in the "Security" section, you will see '"Folderlet.app" was blocked to protect your Mac.'
+   Click "Open Anyway" next to it and enter your Mac password.
+5. If macOS asks again, click "Open Anyway".
+
+■ Get started
+- Folderlet puts an icon (a folder) in the menu bar. It does not appear in the Dock.
+- Click the menu bar icon, choose "Add Folder…", and select the folders you use often.
+  Folderlet reads and writes only inside the folders you select here.
+
+■ When you install a new version
+- You need to do "Open it for the first time" again.
+- Your folders and settings are kept.
+
+See the README in the GitHub repository for details.

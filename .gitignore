@@ -1,0 +1,34 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserdata
+xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Xcode private settings
+*.xcuserstate
+*.xcbkptlist
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Archives
+*.xcarchive
+
+# 開発者個人のフォルダ(要望、メモ、TODO。公開しない)
+private/
+
+# 署名の設定(個人の情報を含む。見本は Config/Signing.xcconfig.example)
+Config/Signing.xcconfig
+
+# ホームページをまとめたもの(tools/build-site.sh _site。GitHub Actions が使う。配布の TICKET-007 で作る)
+_site/

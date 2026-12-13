@@ -1,0 +1,561 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		D73B0F172F713CD4001AE775 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D73B0F012F713CD1001AE775 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D73B0F082F713CD1001AE775;
+			remoteInfo = Folderlet;
+		};
+		D73B0F212F713CD4001AE775 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D73B0F012F713CD1001AE775 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D73B0F082F713CD1001AE775;
+			remoteInfo = Folderlet;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D73B0F092F713CD1001AE775 /* Folderlet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Folderlet.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D73B0F162F713CD4001AE775 /* FolderletTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FolderletTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D73B0F202F713CD4001AE775 /* FolderletUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FolderletUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5E0000000000000000000002 /* Project.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Project.xcconfig; sourceTree = "<group>"; };
+		5E0000000000000000000004 /* Signing.xcconfig.example */ = {isa = PBXFileReference; lastKnownFileType = text; path = Signing.xcconfig.example; sourceTree = "<group>"; };
+		5E0000000000000000000003 /* App.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = App.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D73B0F0B2F713CD1001AE775 /* Folderlet */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Folderlet;
+			sourceTree = "<group>";
+		};
+		D73B0F192F713CD4001AE775 /* FolderletTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FolderletTests;
+			sourceTree = "<group>";
+		};
+		D73B0F232F713CD4001AE775 /* FolderletUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FolderletUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D73B0F062F713CD1001AE775 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D73B0F132F713CD4001AE775 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D73B0F1D2F713CD4001AE775 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D73B0F002F713CD1001AE775 = {
+			isa = PBXGroup;
+			children = (
+				5E0000000000000000000001 /* Config */,
+				D73B0F0B2F713CD1001AE775 /* Folderlet */,
+				D73B0F192F713CD4001AE775 /* FolderletTests */,
+				D73B0F232F713CD4001AE775 /* FolderletUITests */,
+				D73B0F0A2F713CD1001AE775 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D73B0F0A2F713CD1001AE775 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D73B0F092F713CD1001AE775 /* Folderlet.app */,
+				D73B0F162F713CD4001AE775 /* FolderletTests.xctest */,
+				D73B0F202F713CD4001AE775 /* FolderletUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5E0000000000000000000001 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				5E0000000000000000000003 /* App.xcconfig */,
+				5E0000000000000000000002 /* Project.xcconfig */,
+				5E0000000000000000000004 /* Signing.xcconfig.example */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D73B0F082F713CD1001AE775 /* Folderlet */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D73B0F2A2F713CD4001AE775 /* Build configuration list for PBXNativeTarget "Folderlet" */;
+			buildPhases = (
+				D73B0F052F713CD1001AE775 /* Sources */,
+				D73B0F062F713CD1001AE775 /* Frameworks */,
+				D73B0F072F713CD1001AE775 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D73B0F0B2F713CD1001AE775 /* Folderlet */,
+			);
+			name = Folderlet;
+			packageProductDependencies = (
+			);
+			productName = Folderlet;
+			productReference = D73B0F092F713CD1001AE775 /* Folderlet.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D73B0F152F713CD4001AE775 /* FolderletTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D73B0F2D2F713CD4001AE775 /* Build configuration list for PBXNativeTarget "FolderletTests" */;
+			buildPhases = (
+				D73B0F122F713CD4001AE775 /* Sources */,
+				D73B0F132F713CD4001AE775 /* Frameworks */,
+				D73B0F142F713CD4001AE775 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D73B0F182F713CD4001AE775 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D73B0F192F713CD4001AE775 /* FolderletTests */,
+			);
+			name = FolderletTests;
+			packageProductDependencies = (
+			);
+			productName = FolderletTests;
+			productReference = D73B0F162F713CD4001AE775 /* FolderletTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D73B0F1F2F713CD4001AE775 /* FolderletUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D73B0F302F713CD4001AE775 /* Build configuration list for PBXNativeTarget "FolderletUITests" */;
+			buildPhases = (
+				D73B0F1C2F713CD4001AE775 /* Sources */,
+				D73B0F1D2F713CD4001AE775 /* Frameworks */,
+				D73B0F1E2F713CD4001AE775 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D73B0F222F713CD4001AE775 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D73B0F232F713CD4001AE775 /* FolderletUITests */,
+			);
+			name = FolderletUITests;
+			packageProductDependencies = (
+			);
+			productName = FolderletUITests;
+			productReference = D73B0F202F713CD4001AE775 /* FolderletUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D73B0F012F713CD1001AE775 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					D73B0F082F713CD1001AE775 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					D73B0F152F713CD4001AE775 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = D73B0F082F713CD1001AE775;
+					};
+					D73B0F1F2F713CD4001AE775 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = D73B0F082F713CD1001AE775;
+					};
+				};
+			};
+			buildConfigurationList = D73B0F042F713CD1001AE775 /* Build configuration list for PBXProject "Folderlet" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ja,
+			);
+			mainGroup = D73B0F002F713CD1001AE775;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D73B0F0A2F713CD1001AE775 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D73B0F082F713CD1001AE775 /* Folderlet */,
+				D73B0F152F713CD4001AE775 /* FolderletTests */,
+				D73B0F1F2F713CD4001AE775 /* FolderletUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D73B0F072F713CD1001AE775 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D73B0F142F713CD4001AE775 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D73B0F1E2F713CD4001AE775 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D73B0F052F713CD1001AE775 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D73B0F122F713CD4001AE775 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D73B0F1C2F713CD4001AE775 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D73B0F182F713CD4001AE775 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D73B0F082F713CD1001AE775 /* Folderlet */;
+			targetProxy = D73B0F172F713CD4001AE775 /* PBXContainerItemProxy */;
+		};
+		D73B0F222F713CD4001AE775 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D73B0F082F713CD1001AE775 /* Folderlet */;
+			targetProxy = D73B0F212F713CD4001AE775 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D73B0F282F713CD4001AE775 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5E0000000000000000000002 /* Project.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D73B0F292F713CD4001AE775 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5E0000000000000000000002 /* Project.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		D73B0F2B2F713CD4001AE775 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5E0000000000000000000003 /* App.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Folderlet/info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D73B0F2C2F713CD4001AE775 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5E0000000000000000000003 /* App.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Folderlet/info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D73B0F2E2F713CD4001AE775 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.tri9ster.FolderletTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Folderlet.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Folderlet";
+			};
+			name = Debug;
+		};
+		D73B0F2F2F713CD4001AE775 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.tri9ster.FolderletTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Folderlet.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Folderlet";
+			};
+			name = Release;
+		};
+		D73B0F312F713CD4001AE775 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.tri9ster.FolderletUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Folderlet;
+			};
+			name = Debug;
+		};
+		D73B0F322F713CD4001AE775 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.tri9ster.FolderletUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Folderlet;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D73B0F042F713CD1001AE775 /* Build configuration list for PBXProject "Folderlet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D73B0F282F713CD4001AE775 /* Debug */,
+				D73B0F292F713CD4001AE775 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D73B0F2A2F713CD4001AE775 /* Build configuration list for PBXNativeTarget "Folderlet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D73B0F2B2F713CD4001AE775 /* Debug */,
+				D73B0F2C2F713CD4001AE775 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D73B0F2D2F713CD4001AE775 /* Build configuration list for PBXNativeTarget "FolderletTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D73B0F2E2F713CD4001AE775 /* Debug */,
+				D73B0F2F2F713CD4001AE775 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D73B0F302F713CD4001AE775 /* Build configuration list for PBXNativeTarget "FolderletUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D73B0F312F713CD4001AE775 /* Debug */,
+				D73B0F322F713CD4001AE775 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D73B0F012F713CD1001AE775 /* Project object */;
+}

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Folderlet</title>
+    <meta name="description" content="A menu bar app for macOS that lets you browse the folders you use often, preview files, and open folders in Finder or Terminal, right from the menu bar.">
+    <link rel="alternate" hreflang="en" href="https://tri9ster.github.io/Folderlet/">
+    <link rel="alternate" hreflang="ja" href="https://tri9ster.github.io/Folderlet/ja/">
+    <link rel="alternate" hreflang="x-default" href="https://tri9ster.github.io/Folderlet/">
+    <link rel="icon" href="images/app-icon.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="topbar" aria-label="Language">
+            <span aria-current="page">English</span>
+            <a href="ja/" hreflang="ja" lang="ja">日本語</a>
+        </nav>
+
+        <header class="hero">
+            <img class="icon" src="images/app-icon.png" alt="">
+            <h1>Folderlet</h1>
+            <p class="lead">Browse the folders you use often, right from the menu bar.</p>
+            <div class="actions">
+                <a class="button primary" href="https://github.com/tri9ster/Folderlet/releases/latest">Download</a>
+                <a class="button" href="https://github.com/tri9ster/Folderlet">View on GitHub</a>
+            </div>
+            <p class="requirement">macOS 26.2 or later · Apple silicon and Intel · Free (MIT License)</p>
+        </header>
+
+        <img class="screenshot" src="images/main.jpg" width="1440" height="1094" alt="The Folderlet menu in the menu bar. The Pictures folder is open, showing Folder Actions, a subfolder, and image files with small thumbnails as icons. A file's submenu shows Open, Open With, a large preview, and the file's kind, size, and dates.">
+
+        <section>
+            <h2>What it does</h2>
+            <p>
+                Folderlet is a menu bar app for macOS. Add the folders you use often, and open their contents as submenus from the menu bar.
+                Preview files and open a folder in Finder or Terminal without going through Finder first.
+            </p>
+            <ul class="features">
+                <li><strong>Folders in the menu bar</strong><span>Open subfolders as submenus. Each one is read again when you open it, so changes in Finder show up right away.</span></li>
+                <li><strong>File previews</strong><span>Hold the pointer over a file to see a preview, its kind, size, and dates, and to open it with another app.</span></li>
+                <li><strong>Icons</strong><span>An icon before each name. Image files show a small thumbnail of the image.</span></li>
+                <li><strong>Folder Actions</strong><span>Open a folder in Finder or Terminal, copy its path, and paste or move files into it.</span></li>
+                <li><strong>Your way</strong><span>Choose the sort order, the number of items, hidden files, file size and date, and names to exclude.</span></li>
+                <li><strong>Private</strong><span>No internet connection and no data collection. It runs in the App Sandbox and opens only the folders you add.</span></li>
+                <li><strong>English and Japanese</strong><span>The app's screens are available in both languages.</span></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Installation</h2>
+            <ol>
+                <li>Download <code>Folderlet-&lt;version&gt;.dmg</code> from <a href="https://github.com/tri9ster/Folderlet/releases/latest">Releases</a> and open it.</li>
+                <li>Drag Folderlet to the Applications folder.</li>
+            </ol>
+
+            <h3>Opening it for the first time</h3>
+            <p>
+                This app is not notarized by Apple (the author is not a member of Apple's paid Developer Program).
+                macOS blocks it the first time you open it and each time you install a new version. Open it as follows.
+            </p>
+            <ol>
+                <li>Double-click Folderlet in the Applications folder.</li>
+                <li>When you see '"Folderlet.app" Not Opened', click "Done" (do not click "Move to Trash").</li>
+                <li>Open System Settings and choose "Privacy &amp; Security".</li>
+                <li>
+                    Near the bottom, in the "Security" section, you will see '"Folderlet.app" was blocked to protect your Mac.'
+                    Click "Open Anyway" next to it and enter your Mac password.
+                </li>
+                <li>If macOS asks again, click "Open Anyway".</li>
+            </ol>
+            <img class="figure" src="images/privacy-security.en.svg" width="560" height="350" alt="System Settings. Choose Privacy &amp; Security in the sidebar (step 3), then click Open Anyway in the Security section (step 4).">
+
+            <h3>Getting started</h3>
+            <p>
+                Click the folder icon in the menu bar and choose "Add Folder…", or drag a folder from Finder onto the icon.
+                Folderlet reads and writes only inside the folders you add.
+            </p>
+
+            <p class="note">
+                For the menu, Folder Actions, and settings, see the
+                <a href="https://github.com/tri9ster/Folderlet#readme">README</a>.
+            </p>
+        </section>
+
+        <section class="disclaimer">
+            <h2>Disclaimer</h2>
+            <ul>
+                <li>The author is not liable for any damage resulting from the use of this app.</li>
+                <li>Paste Here and Move Here change files on your Mac, and "Overwrite" replaces the existing file. Keep backups of important files.</li>
+                <li>This app comes with no warranty that it works or that it fits your purpose.</li>
+                <li>Whether to open the app with "Open Anyway" is your own decision. The source code is public.</li>
+                <li>Answers to questions, bug fixes, and support for new versions of macOS are not promised. Distribution may stop without notice.</li>
+                <li>This app is made by an individual and is not affiliated with Apple Inc. Apple, Mac, macOS, and Finder are trademarks of Apple Inc.</li>
+            </ul>
+        </section>
+
+        <footer>
+            <ul>
+                <li><a href="https://github.com/tri9ster/Folderlet">Source code</a></li>
+                <li><a href="https://github.com/tri9ster/Folderlet#readme">README</a></li>
+                <li><a href="https://github.com/tri9ster/Folderlet/releases">Releases</a></li>
+                <li><a href="https://github.com/tri9ster/Folderlet/issues">Issues</a></li>
+                <li><a href="https://github.com/tri9ster/Folderlet/blob/main/LICENSE">MIT License</a></li>
+            </ul>
+        </footer>
+    </div>
+</body>
+</html>
