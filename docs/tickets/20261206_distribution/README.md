@@ -59,6 +59,6 @@ TICKET-004 識別子と署名の設定を xcconfig へ(Release のビルド)
 - [x] TICKET-006: 署名の方式と、配布物の作り方
 - [x] TICKET-007: README とホームページ
 - [ ] TICKET-008: 配布物での確認
-- [ ] TICKET-009: GitHub への公開とリリース
+- [x] TICKET-009: GitHub への公開とリリース
 - [x] TICKET-010: 何もしない設定を外す
 - [x] TICKET-011: アプリの名前を決める。名前は Folderlet、すべてを変える、リポジトリは `Folderlet` に決めた
